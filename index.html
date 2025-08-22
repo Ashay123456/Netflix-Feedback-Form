@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Feedback Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <header id="header">
+        <h1 id="title">NET<span>FLIX</span></h1>
+        <h3 id="description">
+          Thank you for signing up to Netflix. Tell me more about yourself.
+        </h3>
+        <section id="survey-form-container">
+          <form action="#" method="get">
+            <div class="input-box">
+              <label for="">name</label>
+              <br />
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div class="input-box">
+              <label for="">Age</label>
+              <br />
+              <input
+                type="number"
+                id="age"
+                placeholder="Enter your age"
+                name="Age"
+                required
+              />
+            </div>
+            <div class="input-box">
+              <label for="">Email</label>
+              <br />
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <div class="input-box">
+              <label>Content Type</label><br />
+              <select name="Content Type" id="dropdown">
+                <option value="movie">Movie</option>
+                <option value="series" selected>Series</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <label>Movie Type</label>
+              <br />
+              <input
+                name="movie"
+                id="first-type"
+                value="comedy"
+                type="checkbox"
+              />
+              <label for="first-type">comedy</label>
+              <input
+                name="movie"
+                id="second-type"
+                value="action"
+                type="checkbox"
+              />
+              <label for="second-type">action</label>
+              <input
+                name="movie"
+                id="third-type"
+                value="thriller"
+                type="checkbox"
+              />
+              <label for="third-type">Thriller</label>
+            </div>
+            <div class="input-box">
+              <label for="Gender">Gender</label><br />
+              <input type="radio" name="gender" id="first-radio" value="male" />
+              <label for="first-radio">Male</label><br />
+
+              <input
+                type="radio"
+                name="gender"
+                id="second-radio"
+                value="female"
+              />
+              <label for="second-radio">Female</label> <br />
+              <input
+                type="radio"
+                name="gender"
+                id="third-radio"
+                value="other"
+              />
+              <label for="third-radio">Other</label>
+            </div>
+            <div class="input-box">
+              <label for="Feedback">Feedback</label><br />
+              <textarea
+                name=""
+                id="feedback"
+                cols="30"
+                rows="10"
+                placeholder="any comment"
+              ></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" id="form-button">Send</button>
+            </div>
+          </form>
+        </section>
+      </header>
+    </div>
+  </body>
+</html>
